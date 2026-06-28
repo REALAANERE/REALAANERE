@@ -1,16 +1,58 @@
-## Hi there 👋
+# 👋 Hi, I'm Kamil
 
-<!--
-**REALAANERE/REALAANERE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="right" width="380" src="https://github-readme-stats.vercel.app/api?username=REALAANERE&show_icons=true&theme=tokyonight"/>
 
-Here are some ideas to get you started:
+## 💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Computer Science student
+- 🐧 Daily driving **Arch Linux**
+- 🤖 Passionate about **Artificial Intelligence**, automation and modern technologies
+- 🔒 Interested in Cybersecurity, Networking and System Administration
+- 💪 Gym enthusiast — I enjoy discipline, consistency and self-improvement
+- 🚀 Always building, learning and exploring new technologies
+
+## 🛠 Tech Stack
+
+**Languages**
+- C++
+- C#
+- Python
+- Java
+- JavaScript
+- SQL
+- HTML
+- CSS
+
+**Operating Systems**
+- Arch Linux
+- Windows
+
+**Tools**
+- Git
+- GitHub
+- CLion
+- Visual Studio
+- VS Code
+- Docker
+- VMware
+- Cisco Packet Tracer
+
+**Databases**
+- MySQL
+- PostgreSQL
+
+## 🌱 Currently Learning
+
+- Artificial Intelligence
+- Linux Administration
+- Cybersecurity
+- Docker & Kubernetes
+- DevOps
+
+## 📊 Most Used Languages
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=REALAANERE&layout=compact&theme=tokyonight)
+
+---
+
+> **"Code. Train. Learn. Repeat."** 🚀💪
